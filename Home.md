@@ -60,3 +60,7 @@ A user is able to log fuel usage, track service dates, and receive reminders abo
 ## Non-Functional Requirements
 * **NFR1:** [Should be easy to use] (https://github.com/bjleatherman/CS690-Final/issues/16)
 * **NFR2:** [Should be fast to use] (https://github.com/bjleatherman/CS690-Final/issues/17)
+
+## Constraints
+* **C1:** Project will be built in dotnet 8
+* **C2:** Project will use a console UI
