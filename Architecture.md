@@ -1,1 +1,1 @@
-![image](https://github.com/user-attachments/assets/4c8fad4d-ac76-4132-af79-273ca486d45b)
+<img width="714" alt="Architecture" src="https://github.com/user-attachments/assets/36b12233-2d6c-4ebd-b21f-a3bdb7fac7fe" />
