@@ -39,7 +39,6 @@ A user is able to log fuel usage, track service dates, and receive reminders abo
 
 * **UC3: A user can log a service event**  
   * [FR6: User can create a time-stamped service log event](https://github.com/bjleatherman/CS690-Final/issues/6)  
-  * [FR7: User can enter how many miles were driven](https://github.com/bjleatherman/CS690-Final/issues/7)
 
 * **UC4: A user can view service history**  
   * [FR8: User can view their previously entries](https://github.com/bjleatherman/CS690-Final/issues/8)  
