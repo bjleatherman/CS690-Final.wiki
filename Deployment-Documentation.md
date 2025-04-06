@@ -1,6 +1,6 @@
 ### Download the executable
 * Go to the latest Release:
-* [[https://github.com/bjleatherman/BusShuttle/releases](https://github.com/bjleatherman/CS369-Final/releases)](https://github.com/bjleatherman/BusShuttle/releases%5d(https:/github.com/bjleatherman/CS369-Final/releases))
+* [Latest Release](https://github.com/bjleatherman/CS369-Final/releases)
 * Download the executable called `Final.zip`
 * Unzip it in your local directory
 
