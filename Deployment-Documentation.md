@@ -5,7 +5,8 @@
 * Unzip it in your local directory
 
 ### Running the application
-* Install dotnet runtime [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* Ensure that the dotnet v8.0 runtime is installed [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)
+* Open your preferred shell environment
 * Go inside the directory you have unzipped
 * Run the following command in terminal
 * `dotnet Final.dll`
