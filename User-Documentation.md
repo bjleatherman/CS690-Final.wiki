@@ -1,7 +1,7 @@
 This document is to show how to run and use a running application.
 
 # Run the application
-* You can follow the steps in the [deployment document](https://github.com/bjleatherman/BusShuttle/wiki/Deployment-Documentation) to run it in your
+* You can follow the steps in the [deployment document](https://github.com/bjleatherman/CS690-Final/wiki/Deployment-Documentation) to run it in your
 local environment.
 
 # Reminders
