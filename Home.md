@@ -57,8 +57,8 @@ A user is able to log fuel usage, track service dates, and receive reminders abo
   * [FR15: User can reschedule reminders](https://github.com/bjleatherman/CS690-Final/issues/15)
 
 ## Non-Functional Requirements
-* **NFR1:** [Should be easy to use] (https://github.com/bjleatherman/CS690-Final/issues/16)
-* **NFR2:** [Should be fast to use] (https://github.com/bjleatherman/CS690-Final/issues/17)
+* **NFR1:** [Should be easy to use](https://github.com/bjleatherman/CS690-Final/issues/16)
+* **NFR2:** [Should be fast to use](https://github.com/bjleatherman/CS690-Final/issues/17)
 
 ## Constraints
 * **C1:** Project will be built in dotnet 8
