@@ -1,6 +1,5 @@
 ### Download the executable
-* Go to the latest Release:
-* [Latest Release](https://github.com/bjleatherman/CS690-Final/releases/tag/v1.0.0)
+* Go to the [Latest Release](https://github.com/bjleatherman/CS690-Final/releases/tag/v1.0.0)
 * Download the executable called `Final.zip`
 * Unzip it in your local directory
 
