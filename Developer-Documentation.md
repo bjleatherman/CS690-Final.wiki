@@ -25,8 +25,8 @@ If you can see the tests passing, you successfully have the development environm
 ### Development
 The repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project:
 * Create a branch
-* Do your changes
-* Test locally and make sure they pass
+* Make modifications
+* Test locally and ensure tests pass
 * Commit/ push your branch
 * Create a pull request
 
