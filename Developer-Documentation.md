@@ -7,7 +7,7 @@ linux distro
 
 ### Clone the repository in your local
 * Run the following command to clone it in your local
-* `git clone https://github.com/bjleatherman/BusShuttle`
+* `git clone https://github.com/bjleatherman/CS690-Final`
 
 ### Testing
 * CD into the solution folder
